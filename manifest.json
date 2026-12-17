@@ -1,7 +1,7 @@
 {
   "id": "chaoliu",
   "name": "潮流AV",
-  "version": "1.11",
+  "version": "1.11.0",
   "description": "潮流AV（18AV 家族）· 10 个分区 · 搜索 · 主演阵容与演员作品（按演员名搜索）· 多分区轮转沉浸刷剧 · 详情页现取 HLS，15 个镜像域名自动切换",
   "author": "TNJKL",
   "runtime": "js",
